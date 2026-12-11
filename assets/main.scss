@@ -114,3 +114,34 @@ blockquote {
 .status-conjecture { color: #828282; border: 1px dashed #b0a99a; }
 .status-lemma      { color: #8b2e2b; border: 1px solid #8b2e2b; }
 .status-theorem    { color: #fbf8f1; background: #8b2e2b; border: 1px solid #8b2e2b; }
+
+/* ── 〈謝辭〉排版：引詩斜體、段首縮排、短分隔線、署名靠右 ── */
+.epigraph {
+  margin: 2em auto 2.5em;
+  max-width: 30em;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.05em;
+  line-height: 1.6;
+}
+.epigraph .epigraph-source {
+  text-align: right;
+}
+.epigraph-closing {
+  margin-top: 3em;
+  text-align: center;
+}
+.xieci p {
+  text-indent: 2em;
+}
+.xieci-rule {
+  width: 3em;
+  margin: 2.5em auto;
+  border-top: 1px solid #828282;
+}
+.xieci-signature {
+  margin-top: 2em;
+  text-align: right;
+}
+.xieci-signature p {
+  margin-bottom: 0.3em;
+}
